@@ -1,0 +1,55 @@
+export const dietPlan = {
+  goal: 'Muscle Building',
+  calorieTarget: 2450,
+  macros: { protein: 165, carbs: 275, fat: 75 },
+  allergies: ['Peanuts'],
+  regenerating: false,
+  meals: [
+    {
+      id: 'm_1',
+      name: 'Breakfast',
+      time: '07:30',
+      items: ['Greek yogurt bowl', 'Banana', 'Granola', 'Peanut butter toast'],
+      calories: 520,
+      macros: { protein: 38, carbs: 62, fat: 14 },
+      completed: true,
+      tags: ['High protein', 'Quick'],
+    },
+    {
+      id: 'm_2',
+      name: 'Lunch',
+      time: '12:30',
+      items: ['Grilled chicken breast', 'Brown rice', 'Steamed broccoli', 'Olive oil drizzle'],
+      calories: 680,
+      macros: { protein: 52, carbs: 78, fat: 16 },
+      completed: false,
+      tags: ['Balanced'],
+    },
+    {
+      id: 'm_3',
+      name: 'Snack',
+      time: '16:00',
+      items: ['Protein shake', 'Handful of almonds', 'Apple'],
+      calories: 340,
+      macros: { protein: 28, carbs: 34, fat: 11 },
+      completed: false,
+      tags: ['Post-workout'],
+    },
+    {
+      id: 'm_4',
+      name: 'Dinner',
+      time: '19:30',
+      items: ['Baked salmon', 'Sweet potato', 'Asparagus', 'Quinoa'],
+      calories: 740,
+      macros: { protein: 44, carbs: 88, fat: 22 },
+      completed: false,
+      tags: ['Omega-3'],
+    },
+  ],
+}
+
+export const nutritionSplit = [
+  { name: 'Protein', value: 165 },
+  { name: 'Carbs', value: 275 },
+  { name: 'Fat', value: 75 },
+]

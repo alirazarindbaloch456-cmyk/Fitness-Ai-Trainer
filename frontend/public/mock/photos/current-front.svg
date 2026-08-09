@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="560" viewBox="0 0 400 560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#bg)"/>
+  <g opacity="0.15" stroke="#10b981" stroke-width="1.5">
+    <line x1="200" y1="0" x2="200" y2="560" stroke-dasharray="4 6"/>
+    <line x1="0" y1="100" x2="400" y2="100"/>
+    <line x1="0" y1="200" x2="400" y2="200"/>
+    <line x1="0" y1="300" x2="400" y2="300"/>
+    <line x1="0" y1="400" x2="400" y2="400"/>
+    <line x1="0" y1="500" x2="400" y2="500"/>
+  </g>
+  <path d="M200 78c13 0 24 11 24 24v8c20 8 34 24 36 48l10 84c1 10-6 18-16 18h-16v86c0 12-10 22-22 22h-3.5a7.5 7.5 0 0 1-15 0H192c-12 0-22-10-22-22v-86h-16c-10 0-17-8-16-18l10-84c2-24 16-40 36-48v-8c0-13 11-24 24-24z" fill="url(#body)"/>
+  <path d="M150 360l-14 150-34-8 22-150M250 360l14 150 34-8-22-150" fill="url(#body)"/>
+  <circle cx="140" cy="100" r="26" fill="#10b981" opacity="0.85"/>
+  <circle cx="260" cy="100" r="26" fill="#0ea5e9" opacity="0.85"/>
+  <circle cx="200" cy="300" r="6" fill="#10b981"/>
+  <circle cx="140" cy="100" r="6" fill="#0f172a"/>
+  <circle cx="260" cy="100" r="6" fill="#0f172a"/>
+  <text x="200" y="540" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="14">FRONT</text>
+</svg>
